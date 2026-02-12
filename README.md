@@ -55,10 +55,3 @@ This repository contains a collection of Power BI dashboards I've developed for 
 **Mueed Khan**  
 Feel free to connect with me on LinkedIn or explore more of my projects here on GitHub!
 
----
-
-*More dashboards will be added as new projects are completed.*
-
----
-
-The LinkedIn link is now added as both a clickable button (with the LinkedIn logo) and as text. This format is clean and professional for GitHub.

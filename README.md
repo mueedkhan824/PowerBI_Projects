@@ -1,8 +1,8 @@
-📊 Power BI Dashboards
+📊 **Power BI Dashboards**
 This folder contains my Power BI dashboards built for business intelligence, analytics, and performance reporting.
 Each project includes a .pbix file that can be opened directly in Power BI Desktop.
 
-Dashboards Included
+<h1/>Dashboards Included<h1/>
 HealthRise Dashboard
 Supply Chain Operations Dashboard
 Migration Tracker Dashboard

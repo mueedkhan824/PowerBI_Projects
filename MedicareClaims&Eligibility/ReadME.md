@@ -1,6 +1,3 @@
-Here's a clean, GitHub-friendly README for your Medicare Claims & Eligibility Dashboard:
-
----
 
 # 💊 Medicare Claims & Eligibility Dashboard
 

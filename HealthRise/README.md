@@ -88,9 +88,6 @@ Workflow efficiency and claim lifecycle insights:
 
 ## 🖼️ Dashboard Preview
 
-*[Add screenshot here]* 
-
-> **Note:** Insert a PNG image of your dashboard by uploading it to this folder and using: `![Dashboard Preview](./dashboard-screenshot.png)`
 <img width="991" height="552" alt="image" src="https://github.com/user-attachments/assets/60822fd0-abc4-41c4-8ff6-1548b8c25af0" />
 <img width="994" height="561" alt="image" src="https://github.com/user-attachments/assets/151a9750-1b57-4b4f-932a-beca9c240845" />
 <img width="991" height="559" alt="image" src="https://github.com/user-attachments/assets/81567aec-1b69-43b3-be03-15138564a56e" />

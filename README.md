@@ -186,7 +186,3 @@ Each dashboard addresses real-world business problems and demonstrates proficien
 - 🍽️ Food delivery operations
 - 📋 Public sector reporting
 
-
----
-
-Would you like me to create individual detailed README files for each project folder (Blinkit, Swiggy, HealthRise, Medicare Claims) with the same professional format?
